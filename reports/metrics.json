@@ -1,34 +1,81 @@
 {
-  "accuracy": 0.7375,
-  "roc_auc": 0.7704,
-  "n_train": 960,
-  "n_test": 240,
-  "churn_rate": 0.4183,
-  "classification_report": {
-    "no_churn": {
-      "precision": 0.7549668874172185,
-      "recall": 0.8142857142857143,
-      "f1-score": 0.7835051546391752,
-      "support": 140.0
+  "dataset_rows": 7043,
+  "churn_rate": 0.2654,
+  "n_train": 5634,
+  "n_test": 1409,
+  "selected_model": "logistic_regression",
+  "cross_validation": {
+    "logistic_regression": {
+      "roc_auc_mean": 0.8459,
+      "roc_auc_std": 0.0124
     },
-    "churn": {
-      "precision": 0.7078651685393258,
-      "recall": 0.63,
-      "f1-score": 0.6666666666666666,
-      "support": 100.0
+    "random_forest": {
+      "roc_auc_mean": 0.8368,
+      "roc_auc_std": 0.0093
     },
-    "accuracy": 0.7375,
-    "macro avg": {
-      "precision": 0.7314160279782722,
-      "recall": 0.7221428571428572,
-      "f1-score": 0.7250859106529209,
-      "support": 240.0
-    },
-    "weighted avg": {
-      "precision": 0.7353411712180965,
-      "recall": 0.7375,
-      "f1-score": 0.7348224513172965,
-      "support": 240.0
+    "hist_gradient_boosting": {
+      "roc_auc_mean": 0.8341,
+      "roc_auc_std": 0.0062
     }
-  }
+  },
+  "test_results": {
+    "logistic_regression": {
+      "accuracy": 0.7381,
+      "roc_auc": 0.8413
+    },
+    "random_forest": {
+      "accuracy": 0.7779,
+      "roc_auc": 0.8339
+    },
+    "hist_gradient_boosting": {
+      "accuracy": 0.7857,
+      "roc_auc": 0.8308
+    }
+  },
+  "selected_model_test": {
+    "accuracy": 0.7381,
+    "roc_auc": 0.8413
+  },
+  "top_features": [
+    {
+      "feature": "tenure",
+      "importance": 0.1485
+    },
+    {
+      "feature": "InternetService",
+      "importance": 0.0491
+    },
+    {
+      "feature": "Contract",
+      "importance": 0.0365
+    },
+    {
+      "feature": "MonthlyCharges",
+      "importance": 0.033
+    },
+    {
+      "feature": "TotalCharges",
+      "importance": 0.0115
+    },
+    {
+      "feature": "StreamingMovies",
+      "importance": 0.0056
+    },
+    {
+      "feature": "StreamingTV",
+      "importance": 0.0053
+    },
+    {
+      "feature": "OnlineSecurity",
+      "importance": 0.0044
+    },
+    {
+      "feature": "TechSupport",
+      "importance": 0.0039
+    },
+    {
+      "feature": "PaymentMethod",
+      "importance": 0.0032
+    }
+  ]
 }
